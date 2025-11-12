@@ -1,0 +1,41 @@
+{
+
+    "configurations": [
+
+        {
+
+            "name": "Win32",
+
+            "includePath": [
+
+                "${workspaceFolder}/**",
+
+                "C:/Users/antho/Desktop/MSYS2/mingw64/include"
+                
+            ],
+
+            "defines": [
+
+                "_DEBUG",
+
+                "UNICODE",
+
+                "_UNICODE"
+
+            ],
+
+            "compilerPath": "C:/Program Files/LLVM/bin/clang.exe",
+
+            "cStandard": "c17",
+
+            "cppStandard": "c++17",
+
+            "intelliSenseMode": "windows-clang-x64"
+
+        }
+
+    ],
+
+    "version": 4
+
+}
